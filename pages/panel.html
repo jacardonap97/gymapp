@@ -17,7 +17,7 @@
         <section>
             <h2>Registrar socio</h2>
 
-            <form>
+            <form id="formSocio">
                 <div>
                     <label for="nombre">Nombre completo:</label>
                     <input type="text" id="nombre" name="nombre" required>
@@ -43,18 +43,21 @@
                     </select>
                 </div>
 
-                <button type="submit">Registrar socio</button>
+                <button type="submit" id="btnRegistrar">Registrar socio</button>
             </form>
         </section>
 
         <section>
             <h2>Lista de socios</h2>
 
-            <div id="listaSocios">
-               
-            </div>
+            <div id="mensajeEstado"></div>
+
+            <div id="listaSocios"></div>
         </section>
+
     </main>
+
+    <script type="module" src="../js/panel.js"></script>
 
 </body>
 </html>
